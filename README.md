@@ -1,2 +1,2 @@
 # Chess-game-
-chess game using python oops and tkinter foe gui 
+chess game using python oops and tkinter for gui 
